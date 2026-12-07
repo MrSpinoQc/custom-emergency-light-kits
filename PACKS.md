@@ -1,10 +1,17 @@
 # Catalogue des packs
 
-Les fiches indiquent le cœur CELK et le montage auxquels chaque essai s’applique. Les photos sur établi montrent les accessoires du kit. Les schémas de pose, lorsqu’ils sont disponibles, utilisent des silhouettes génériques et les pivots des montages publiés.
+Les fiches indiquent le cœur CELK et le montage auxquels chaque essai s’applique. Les photos sur établi montrent les accessoires du kit. Les planches de pose projettent les pivots des montages publiés en quatre vues sur des silhouettes génériques. [Provenance des planches](images/placements/PROVENANCE.md).
 
 ## Sadler V05 R4 · CELK v0.3.3.5
 
 Le lot de jeu réunit les trois montages du Sadler, les accessoires de signalisation CELK et le panneau arrière à trois articulations. En GTA solo, les cabochons noirs au repos, la double flèche, la pause, la reprise et l’extinction au repli ont été confirmés. Les fichiers de jeu correspondent à l’arborescence qualifiée avec le lecteur `0.3.3-socle.8`. Essai à deux clients reporté. [ZIP de jeu Sadler V05 R4](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/download/v0.3.3.5/CELK-Sadler-V05-R4-jeu-socle.8.zip) · [Installation](https://github.com/MrSpinoQc/custom-emergency-light-kits/blob/72b27ecdac25e99c4d0d989447cf4b6bb33b6beb/versions/0.3.3.5/INSTALLATION.md)
+
+<details>
+<summary>Quatre vues · poses communes aux trois variantes R4</summary>
+
+![Sadler V05 R4, projection des pivots en quatre vues](images/placements/schema-pose-sadler.png)
+
+</details>
 
 ## Ensembles CELK 0.3.2
 
@@ -22,11 +29,25 @@ L’ensemble `060a37bf` réunit le montage Police et la ressource `celk_pack_pha
 
 [Télécharger l’ensemble Phantom](https://raw.githubusercontent.com/MrSpinoQc/custom-emergency-light-kits/2b67b717dab6486deb1744418c48c2448d11d50b/telechargements/ensemble-phantom-060a37bf.zip) · [Installation par dépôt](versions/0.3.2/INSTALLATION.md)
 
+<details>
+<summary>Quatre vues · Phantom Police</summary>
+
+![Phantom Grand Format, projection des pivots en quatre vues](images/placements/schema-pose-phantom.png)
+
+</details>
+
 ## Airport Bus Police V05
 
 Le montage pour `airbus` comporte **20 pièces** et **trois scènes**. La séance solo a vérifié les trois scènes, dont **Tour du périmètre**, les quatre modules blancs PR06 accessibles dans **J** et le retour de la souris après fermeture du menu. L’ensemble `78be8891` fournit `celk_pack_airport_bus_v05` **0.5.0**.
 
 [Télécharger l’ensemble Airport Bus](https://raw.githubusercontent.com/MrSpinoQc/custom-emergency-light-kits/2b67b717dab6486deb1744418c48c2448d11d50b/telechargements/ensemble-airbus-78be8891.zip) · [Installation par dépôt](versions/0.3.2/INSTALLATION.md)
+
+<details>
+<summary>Quatre vues · Airport Bus Police</summary>
+
+![Airport Bus Police V05, projection des pivots en quatre vues](images/placements/schema-pose-airbus.png)
+
+</details>
 
 ## Kuruma V05 · trois variantes
 
@@ -63,6 +84,27 @@ Rendu Studio V05 des accessoires conçus par **Julien**. La rampe et les trois f
 </details>
 
 [Provenance et crédits des visuels](images/kuruma/PROVENANCE.md)
+
+<details>
+<summary>Quatre vues · Police v2</summary>
+
+![Kuruma Police v2, projection des pivots en quatre vues](images/placements/schema-pose-kuruma-police.png)
+
+</details>
+
+<details>
+<summary>Quatre vues · Ambulance blanche</summary>
+
+![Kuruma Ambulance blanche, projection des pivots en quatre vues](images/placements/schema-pose-kuruma-ambulance.png)
+
+</details>
+
+<details>
+<summary>Quatre vues · Mécano jaune</summary>
+
+![Kuruma Mécano jaune, projection des pivots en quatre vues](images/placements/schema-pose-kuruma-mecano.png)
+
+</details>
 
 ## Hellfire Police V08
 
@@ -102,6 +144,13 @@ La livraison installe **15 pièces**, réparties en **neuf familles**. Le visuel
 **Qualification** · 5/5 contrôles GTA solo sur l’export distribué et CELK 0.2.0-rc.2-hellfire.5. Pose, diffusion et extinction Q, deux têtes J, portes, mouvement et reprise du montage ont été contrôlés. Le multijoueur reste non testé. [Essais et limites](versions/0.2.0-rc.2-hellfire.5/README.md#essais-et-limites)
 
 [Préversion et téléchargements historiques](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/tag/v0.2.0-rc.2-hellfire.5) · [Installation historique](versions/0.2.0-rc.2-hellfire.5/INSTALLATION.md) · [Empreintes](versions/0.2.0-rc.2-hellfire.5/SHA256SUMS.txt)
+
+<details>
+<summary>Quatre vues · Hellfire Police V08</summary>
+
+![Hellfire Police V08, projection des pivots en quatre vues](images/placements/schema-pose-gauntlet4.png)
+
+</details>
 
 ## Crédits
 

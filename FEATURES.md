@@ -46,7 +46,7 @@ FiveM rapporte 35 contrôles logiciels réussis. L’essai GTA sur cette version
 
 ## Documentation et travaux en cours
 
-Le [catalogue](PACKS.md) relie chaque montage à sa version. Les rendus Studio montrent les optiques seules sur établi. Les vues de pose sur silhouettes génériques sont en préparation. Les [intégrations externes](COMPATIBILITE.md) gardent leur propre périmètre d’essai.
+Le [catalogue](PACKS.md) relie chaque montage à sa version. Les rendus Studio montrent les optiques seules sur établi. Les planches de pose illustrent les pivots des montages publiés sur des silhouettes génériques. Les [intégrations externes](COMPATIBILITE.md) gardent leur propre périmètre d’essai.
 
 ## Confirmé pour plus tard
 

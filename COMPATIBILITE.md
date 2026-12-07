@@ -1,5 +1,9 @@
 # Dépendances et intégrations
 
+## Choisir les dépendances
+
+Pars du guide de la version que tu installes. Le cœur, le préparateur et les ensembles ont chacun leur version. En mode autonome, garde les intégrations facultatives désactivées. Pour Qbox, LVC ou ox_lib, utilise la combinaison et l’ordre de démarrage documentés pour le cœur retenu. La qualification autonome et les adaptateurs de la génération 0.4.0.0 sont en attente.
+
 ## CELK v0.3.3.5 · Sadler V05 R4
 
 | Composant | Prérequis et portée |

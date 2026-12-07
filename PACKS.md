@@ -1,8 +1,10 @@
 # Catalogue des packs
 
+Les fiches indiquent le cœur CELK et le montage auxquels chaque essai s’applique. Les photos sur établi montrent les accessoires du kit. Les schémas de pose, lorsqu’ils sont disponibles, utilisent des silhouettes génériques et les pivots des montages publiés.
+
 ## Sadler V05 R4 · CELK v0.3.3.5
 
-Le lot de jeu réunit les trois montages du Sadler, les accessoires de signalisation de Try Again Studio 3D et le panneau arrière à trois articulations. En GTA solo, les cabochons noirs au repos, la double flèche, la pause, la reprise et l’extinction au repli ont été confirmés. Les fichiers de jeu correspondent à l’arborescence qualifiée avec le lecteur `0.3.3-socle.8`. Essai à deux clients reporté. [ZIP de jeu Sadler V05 R4](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/download/v0.3.3.5/CELK-Sadler-V05-R4-jeu-socle.8.zip) · [Installation](https://github.com/MrSpinoQc/custom-emergency-light-kits/blob/72b27ecdac25e99c4d0d989447cf4b6bb33b6beb/versions/0.3.3.5/INSTALLATION.md)
+Le lot de jeu réunit les trois montages du Sadler, les accessoires de signalisation CELK et le panneau arrière à trois articulations. En GTA solo, les cabochons noirs au repos, la double flèche, la pause, la reprise et l’extinction au repli ont été confirmés. Les fichiers de jeu correspondent à l’arborescence qualifiée avec le lecteur `0.3.3-socle.8`. Essai à deux clients reporté. [ZIP de jeu Sadler V05 R4](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/download/v0.3.3.5/CELK-Sadler-V05-R4-jeu-socle.8.zip) · [Installation](https://github.com/MrSpinoQc/custom-emergency-light-kits/blob/72b27ecdac25e99c4d0d989447cf4b6bb33b6beb/versions/0.3.3.5/INSTALLATION.md)
 
 ## Ensembles CELK 0.3.2
 
@@ -10,7 +12,7 @@ Les trois ensembles de jeu ci-dessous sont pris en charge par le [dépôt CELK 0
 
 ## Phantom Grand Format · 0.1.0
 
-Quatre types d’optiques conçues par **Spino**, leurs lentilles rouges et bleues et un montage Police à 14 accessoires pour le Phantom GTA d’origine. Les positions couvrent la calandre, le pare-chocs, le pare-brise et les marchepieds. La livraison de modèle inclut cinq scènes. Le véhicule est fourni par GTA V.
+Quatre types d’optiques conçues par **Julien**, leurs lentilles rouges et bleues et un montage Police à 14 accessoires pour le Phantom GTA d’origine. Les positions couvrent la calandre, le pare-chocs, le pare-brise et les marchepieds. La livraison de modèle inclut cinq scènes. Le véhicule est fourni par GTA V.
 
 ![Les quatre optiques Phantom allumées sur un établi dans un garage mécanique](images/phantom-grand-format-garage.png)
 
@@ -45,7 +47,7 @@ Le contrôle solo a vérifié la disparition des pièces et des effets lors des 
 
 ![Les optiques Police v2 allumées sur un établi de garage](images/kuruma/kuruma-v05-optiques-police.jpg)
 
-Rendu Studio V05 des accessoires conçus par **Spino**. La rampe et les trois familles de modules couvrent les sept poses Police. Chaque paire gauche-droite est représentée par un exemplaire. Les supports noirs servent à la présentation sur l’établi.
+Rendu Studio V05 des accessoires conçus par **Julien**. La rampe et les trois familles de modules couvrent les sept poses Police. Chaque paire gauche-droite est représentée par un exemplaire. Les supports noirs servent à la présentation sur l’établi.
 
 <details>
 <summary>Optiques Ambulance blanche et Mécano jaune</summary>
@@ -60,50 +62,13 @@ Rendu Studio V05 des accessoires conçus par **Spino**. La rampe et les trois fa
 
 </details>
 
-#### Vues montées dans l’Atelier R03
-
-Aperçus de la Kuruma civile de GTA V avec les poses de l’ensemble `41340f59`, utilisé en CELK 0.3.1 et 0.3.2. Les cinq angles par variante montrent la carrosserie et les emplacements. L’éclairage de l’aperçu dépend de la phase indiquée.
-
-<details>
-<summary>Police v2 · cinq vues</summary>
-
-![Kuruma Police v2 équipée, vue de trois quarts avant dans l’Atelier](images/kuruma/vehicule/police-trois-quarts-avant.png)
-
-*Double alternance gauche–droite à 3,040 s.*
-
-[Avant](images/kuruma/vehicule/police-avant.png) · [Arrière](images/kuruma/vehicule/police-arriere.png) · [Profil gauche](images/kuruma/vehicule/police-profil-gauche.png) · [Dessus](images/kuruma/vehicule/police-dessus.png)
-
-</details>
-
-<details>
-<summary>Ambulance blanche · cinq vues</summary>
-
-![Kuruma Ambulance blanche équipée, vue de trois quarts avant dans l’Atelier](images/kuruma/vehicule/ambulance-trois-quarts-avant.png)
-
-*Arrivée · blanc alterné à 3,000 s.*
-
-[Avant](images/kuruma/vehicule/ambulance-avant.png) · [Arrière](images/kuruma/vehicule/ambulance-arriere.png) · [Profil gauche](images/kuruma/vehicule/ambulance-profil-gauche.png) · [Dessus](images/kuruma/vehicule/ambulance-dessus.png)
-
-</details>
-
-<details>
-<summary>Mécano jaune · cinq vues</summary>
-
-![Kuruma Mécano jaune équipée, vue de trois quarts avant dans l’Atelier](images/kuruma/vehicule/mecano-trois-quarts-avant.png)
-
-*Intervention · jaune en croix à 3,120 s.*
-
-[Avant](images/kuruma/vehicule/mecano-avant.png) · [Arrière](images/kuruma/vehicule/mecano-arriere.png) · [Profil gauche](images/kuruma/vehicule/mecano-profil-gauche.png) · [Dessus](images/kuruma/vehicule/mecano-dessus.png)
-
-</details>
-
 [Provenance et crédits des visuels](images/kuruma/PROVENANCE.md)
 
 ## Hellfire Police V08
 
 **Parcours historique.** Les résultats ci-dessous accompagnent la version **0.2.0-rc.2-hellfire.5**.
 
-Un montage Police à **15 pièces** pour le Gauntlet Hellfire de GTA V, conçu par **Spino**. La livraison regroupe la rampe V08, les feux V07 et les deux projecteurs V06. La scène **Hellfire complète · Double alternance** comporte **50 pistes**.
+Un montage Police à **15 pièces** pour le Gauntlet Hellfire de GTA V, conçu par **Julien**. La livraison regroupe la rampe V08, les feux V07 et les deux projecteurs V06. La scène **Hellfire complète · Double alternance** comporte **50 pistes**.
 
 | Ressource requise | Version |
 | --- | --- |
@@ -138,30 +103,6 @@ La livraison installe **15 pièces**, réparties en **neuf familles**. Le visuel
 
 [Préversion et téléchargements historiques](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/tag/v0.2.0-rc.2-hellfire.5) · [Installation historique](versions/0.2.0-rc.2-hellfire.5/INSTALLATION.md) · [Empreintes](versions/0.2.0-rc.2-hellfire.5/SHA256SUMS.txt)
 
-<details>
-<summary><strong>Voir le montage sur le Hellfire · aperçu Atelier R02</strong></summary>
-
-![Hellfire équipé de 15 pièces, aperçu 3D dans l’Atelier R02](images/hellfire-v08-placement-atelier-r02.png)
-
-*Capture existante de l’aperçu 3D Atelier R02, en trois-quarts avant. Les 15 pièces, leurs poses et les réglages du montage correspondent au fichier distribué. Phase lumineuse non consignée.*
-
-[Provenance de la capture](images/hellfire-police-v08-provenance.md#aperçu-de-placement-atelier-r02)
-
-</details>
-
-<details>
-<summary><strong>Captures en jeu à compléter</strong></summary>
-
-| Vue à ajouter | Contenu attendu |
-| --- | --- |
-| Avant et arrière | Hellfire entier avec le montage publié et les fixations lisibles. |
-| Profil gauche et dessus | Position des modules sous les rétroviseurs, des feux latéraux et du matériel sur le toit. |
-| Scène allumée | Double alternance sur la version publiée, avec le nom de scène et sa phase pour la légende. |
-| Projecteurs orientés | Les deux têtes J, leurs socles et le dégagement des faisceaux. |
-| Menu F6 | Hellfire à l’arrêt avec le nom du montage sélectionné et les pièces visibles. |
-
-</details>
-
 ## Crédits
 
-**Spino**, auteur de Custom Emergency Light Kits et de ses accessoires. Les conditions de partage et la licence restent à définir.
+**Developed by Julien**. Les conditions de partage et la licence restent à définir.

@@ -2,6 +2,10 @@
 
 [État des fonctionnalités et travaux prévus](FEATURES.md)
 
+## Documentation · 7 décembre 2026
+
+Les guides relient chaque pack aux téléchargements et aux empreintes de la version correspondante. La [qualification de la génération 0.4.0.0](FEATURES.md#génération-0400-en-préparation) est suivie séparément.
+
 ## 0.3.3.5 · Sadler V05 R4 · 25 novembre 2026
 
 - Cabochons noirs au repos sur le montage articulé et le montage fixe. Motif Double flèche, pause, reprise et extinction au repli confirmés en GTA solo.

@@ -1,6 +1,10 @@
 # Fonctionnalités et suivi du développement
 
-Mis à jour le **25 novembre 2026**. [Préversion v0.3.3.5](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/tag/v0.3.3.5) · [Dépendances](COMPATIBILITE.md)
+Mis à jour le **7 décembre 2026**. [Préversion v0.3.3.5](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/tag/v0.3.3.5) · [Dépendances](COMPATIBILITE.md)
+
+## Génération 0.4.0.0 en préparation
+
+La qualification de la distribution autonome est en cours. Elle doit couvrir une installation neuve depuis les ZIP, les variantes réellement livrées et la combinaison exacte du cœur et de l’adaptateur facultatif. Les téléchargements et validations ci-dessous restent rattachés à leurs versions respectives. Le prochain état de livraison paraîtra ici et dans les Releases.
 
 ## Sadler V05 R4 · CELK v0.3.3.5
 
@@ -42,7 +46,7 @@ FiveM rapporte 35 contrôles logiciels réussis. L’essai GTA sur cette version
 
 ## Documentation et travaux en cours
 
-Le [catalogue](PACKS.md) présente le Fantôme et le Hellfire. La [galerie Kuruma](PACKS.md#galerie-kuruma) réunit trois rendus Studio des accessoires et quinze aperçus de placement dans l’Atelier. Les captures en jeu de l’Airport Bus et de la Kuruma restent à ajouter. Le suivi des [intégrations externes](COMPATIBILITE.md) est mis à jour avec les essais par version. Les scènes éditées dans l’Atelier font l’objet d’une qualification par export.
+Le [catalogue](PACKS.md) relie chaque montage à sa version. Les rendus Studio montrent les optiques seules sur établi. Les vues de pose sur silhouettes génériques sont en préparation. Les [intégrations externes](COMPATIBILITE.md) gardent leur propre périmètre d’essai.
 
 ## Confirmé pour plus tard
 
@@ -52,8 +56,14 @@ Le [catalogue](PACKS.md) présente le Fantôme et le Hellfire. La [galerie Kurum
 | **Accès par métier et grade** | Définir les accès Police et Ambulance et prévoir un menu de gestion pour les responsables. Les règles précises seront définies pendant la conception. |
 | **Véhicules tiers** | Ajouter un parcours pour importer, équiper et qualifier des modèles tiers compatibles. |
 
+Les guides de création de pièces 3D avec l’IA sont envisagés. L’Atelier reste l’outil de préparation des montages.
+
 ## Reporté
 
 L’ajustement des montages en jeu par un administrateur est prévu à une étape ultérieure. La pose se règle actuellement dans l’Atelier.
+
+## Soutenir le développement
+
+Un Patreon est envisagé pour partager des nouvelles plus régulières. La formule et le rythme restent à définir. Les annonces et les téléchargements publics restent accessibles sur GitHub.
 
 [Proposer une fonctionnalité ou signaler un problème](https://github.com/MrSpinoQc/custom-emergency-light-kits/issues)

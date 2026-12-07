@@ -4,6 +4,11 @@
 
 L’administrateur choisit le créneau et installe manuellement une paire script et pack documentée. Conserve une sauvegarde cohérente du runtime, des packs, du CFG et de tout `celk_runtime/local`. Essaie la nouvelle combinaison sur une copie de ton serveur avec ses données avant l’intervention.
 
+## Mettre à jour une préversion 0.3.3.x
+
+- Pour le **Sadler V05 R4**, suis la [procédure 0.3.3.5](https://github.com/MrSpinoQc/custom-emergency-light-kits/blob/v0.3.3.5/versions/0.3.3.5/INSTALLATION.md). Sauvegarde la génération et garde une seule révision active du Sadler. Fais le premier essai R4 dans une instance distincte de la R3.
+- Pour corriger l’écran noir de **0.3.3.1**, suis la [procédure 0.3.3.2](https://github.com/MrSpinoQc/custom-emergency-light-kits/blob/v0.3.3.2/versions/0.3.3.2/INSTALLATION.md). Mets en place le cœur et le préparateur ensemble, puis vérifie F6 et Échap.
+
 ## Passer à CELK 0.3.2
 
 Sauvegarde la version installée du script et des packs, les données de `local/` et le CFG. Prépare le nouveau dépôt et sa génération sur une copie. Vérifie tes sauvegardes et l’intégration facultative que tu utilises avant de changer de génération. En cas de retour arrière, rétablis la génération précédente avec ses fichiers et ses données cohérentes.

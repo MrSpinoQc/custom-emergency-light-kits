@@ -1,24 +1,25 @@
 # Installer Custom Emergency Light Kits
 
-1. Choisis le parcours qui correspond au pack et relève les prérequis dans [Dépendances](COMPATIBILITE.md).
-2. Télécharge les ZIP du cœur, du préparateur et de l’ensemble indiqués dans son guide. Si un adaptateur répond à ton besoin, télécharge sa version séparément.
-3. Compare les empreintes SHA-256 publiées, puis prépare l’installation dans un environnement de test. Sous PowerShell, exécute `Get-FileHash -Algorithm SHA256` sur chaque ZIP.
-4. Suis le démarrage du guide, puis vérifie que le pack apparaît et qu’un montage s’ouvre, s’allume et s’éteint. Pour une mise à jour, [sauvegarde la configuration et les données de CELK](MISES-A-JOUR.md#retour-arrière) avant de remplacer les fichiers.
+Pour une **première installation**, la préversion publique **0.3.3.5** fournit un parcours avec le **Sadler V05 R4**. La **0.4.0.0** est en développement. [Suivre sa qualification](FEATURES.md#génération-0400-en-préparation).
 
-Pour **CELK v0.3.3.5** et le Sadler V05 R4, prendre les [ZIP de la préversion](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/tag/v0.3.3.5) et suivre le [guide d’installation](https://github.com/MrSpinoQc/custom-emergency-light-kits/blob/72b27ecdac25e99c4d0d989447cf4b6bb33b6beb/versions/0.3.3.5/INSTALLATION.md). Préparer R4 dans une instance distincte du R3.
+## Essayer CELK avec le Sadler R4
+
+Prévois un serveur FiveM de test avec **FXServer 38435 ou supérieur**, **build GTA 3889**, **OneSync** et le **Node 22 fourni par FXServer**. Le guide du préparateur décrit l’environnement utilisé hors serveur.
+
+| Fichier | À quoi il sert |
+| --- | --- |
+| [Cœur CELK](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/download/v0.3.3.5/CELK-script-socle.8.zip) | Ressource FiveM et panneau de commandes intégré |
+| [Préparateur](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/download/v0.3.3.5/CELK-preparateur-depot-socle.8.zip) | Préparation de l’installation et ordre de démarrage |
+| [Pack Sadler R4](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/download/v0.3.3.5/CELK-Sadler-V05-R4-jeu-socle.8.zip) | Optiques et montages pour le Sadler |
+| [Adaptateur ox_lib facultatif](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/download/v0.3.3.5/CELK-adaptateur-Interface-ox-lib-socle.1.zip) | Interface alternative, vérifiée en simulation |
+
+Compare les [empreintes SHA-256](https://github.com/MrSpinoQc/custom-emergency-light-kits/blob/v0.3.3.5/versions/0.3.3.5/SHA256SUMS.txt) des ZIP puis suis le **[guide d’installation Sadler R4](https://github.com/MrSpinoQc/custom-emergency-light-kits/blob/v0.3.3.5/versions/0.3.3.5/INSTALLATION.md)**. Le premier essai en jeu utilise **F6** pour équiper le montage, puis **J** pour commander le panneau. Le parcours avec le panneau intégré a été vérifié en solo. L’essai à deux clients reste ouvert.
+
+## Mettre à jour une installation existante
+
+Sauvegarde le profil, les montages et la génération avant de changer de version. [Mise à jour et retour arrière](MISES-A-JOUR.md#retour-arrière).
 
 > [!WARNING]
-> **CELK 0.3.3.1 peut afficher un écran noir dans FiveM.** Le correctif est disponible en [0.3.3.2](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/tag/v0.3.3.2). Le [guide 0.3.3.1](https://github.com/MrSpinoQc/custom-emergency-light-kits/blob/v0.3.3.1/versions/0.3.3.1/INSTALLATION.md) documente les installations historiques.
+> La 0.3.3.1 peut afficher un écran noir. Pour cette installation, remplace ensemble le cœur et le préparateur par [le correctif 0.3.3.2](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/tag/v0.3.3.2). [Étapes de mise à jour](https://github.com/MrSpinoQc/custom-emergency-light-kits/blob/v0.3.3.2/versions/0.3.3.2/INSTALLATION.md).
 
-Pour **CELK 0.3.3.2**, suivre le [guide d’installation et de mise à jour](https://github.com/MrSpinoQc/custom-emergency-light-kits/blob/v0.3.3.2/versions/0.3.3.2/INSTALLATION.md). Remplacer ensemble le cœur et le préparateur et garder les montages existants.
-
-Pour **CELK 0.3.2** et ses ensembles Phantom, Airport Bus et Kuruma, suivre le [guide 0.3.2](versions/0.3.2/INSTALLATION.md).
-
-[Script et ensembles](README.md#téléchargements) · [Dépendances et intégrations](COMPATIBILITE.md) · [Catalogue](PACKS.md)
-
-## Guides des versions archivées
-
-- **CELK 0.3.1** · [Guide d’origine](versions/0.3.1/INSTALLATION.md) · [Préversion](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/tag/v0.3.1)
-- **Hellfire Police V08** · [Préversion 0.2.0-rc.2-hellfire.5](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/tag/v0.2.0-rc.2-hellfire.5) · [Guide d’origine](versions/0.2.0-rc.2-hellfire.5/INSTALLATION.md)
-- **Phantom Grand Format Police** · [Préversion 0.2.0-rc.1](https://github.com/MrSpinoQc/custom-emergency-light-kits/releases/tag/v0.2.0-rc.1) · [Guide d’origine](versions/0.2.0-rc.1/INSTALLATION.md)
-- **Phantom · première revue publique** · [Guide 0.1.2](versions/0.1.2/INSTALLATION.md)
+[Choisir un pack](PACKS.md) · [Dépendances et intégrations](COMPATIBILITE.md) · [Guides des versions archivées](ARCHIVES.md#versions).

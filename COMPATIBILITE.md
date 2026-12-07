@@ -1,8 +1,10 @@
 # Dépendances et intégrations
 
+La **0.4.0.0** est en cours de qualification. La liste des dépendances et des intégrations prises en charge sera publiée avec les ZIP autonomes testés. Pour une installation aujourd’hui, utilise les exigences de la préversion choisie ci-dessous. [Suivi 0.4.0.0](FEATURES.md#génération-0400-en-préparation) · [Installation](INSTALLATION.md).
+
 ## Choisir les dépendances
 
-Pars du guide de la version que tu installes. Le cœur, le préparateur et les ensembles ont chacun leur version. En mode autonome, garde les intégrations facultatives désactivées. Pour Qbox, LVC ou ox_lib, utilise la combinaison et l’ordre de démarrage documentés pour le cœur retenu. La qualification autonome et les adaptateurs de la génération 0.4.0.0 sont en attente.
+Pars du guide de la version que tu installes. Le cœur, le préparateur et les ensembles ont chacun leur version. En mode autonome, garde les intégrations facultatives désactivées. Pour Qbox, LVC ou ox_lib, utilise la combinaison et l’ordre de démarrage documentés pour le cœur retenu.
 
 ## CELK v0.3.3.5 · Sadler V05 R4
 
